@@ -1,0 +1,1186 @@
+date,hospitalized_covid_patients,county,deprecated_period,period,obstimes_hosp
+2024-07-30,208,San Diego,Eval,Eval,394
+2024-07-31,194,San Diego,Eval,Eval,395
+2023-07-03,50,Orange,Fit,Tuning,1
+2023-07-04,54,Orange,Fit,Tuning,2
+2023-07-05,52,Orange,Fit,Tuning,3
+2023-07-06,61,Orange,Fit,Tuning,4
+2023-07-07,59,Orange,Fit,Tuning,5
+2023-07-08,57,Orange,Fit,Tuning,6
+2023-07-09,67,Orange,Fit,Tuning,7
+2023-07-10,64,Orange,Fit,Tuning,8
+2023-07-11,66,Orange,Fit,Tuning,9
+2023-07-12,64,Orange,Fit,Tuning,10
+2023-07-13,51,Orange,Fit,Tuning,11
+2023-07-14,63,Orange,Fit,Tuning,12
+2023-07-15,68,Orange,Fit,Tuning,13
+2023-07-16,50,Orange,Fit,Tuning,14
+2023-07-17,56,Orange,Fit,Tuning,15
+2023-07-18,63,Orange,Fit,Tuning,16
+2023-07-19,54,Orange,Fit,Tuning,17
+2023-07-20,56,Orange,Fit,Tuning,18
+2023-07-21,65,Orange,Fit,Tuning,19
+2023-07-22,60,Orange,Fit,Tuning,20
+2023-07-23,58,Orange,Fit,Tuning,21
+2023-07-24,52,Orange,Fit,Tuning,22
+2023-07-25,54,Orange,Fit,Tuning,23
+2023-07-26,46,Orange,Fit,Tuning,24
+2023-07-27,52,Orange,Fit,Tuning,25
+2023-07-28,41,Orange,Fit,Tuning,26
+2023-07-29,48,Orange,Fit,Tuning,27
+2023-07-30,60,Orange,Fit,Tuning,28
+2023-07-31,66,Orange,Fit,Tuning,29
+2023-08-01,56,Orange,Fit,Tuning,30
+2023-08-02,82,Orange,Fit,Tuning,31
+2023-08-03,70,Orange,Fit,Tuning,32
+2023-08-04,73,Orange,Fit,Tuning,33
+2023-08-05,61,Orange,Fit,Tuning,34
+2023-08-06,80,Orange,Fit,Tuning,35
+2023-08-07,63,Orange,Fit,Tuning,36
+2023-08-08,60,Orange,Fit,Tuning,37
+2023-08-09,63,Orange,Fit,Tuning,38
+2023-08-10,74,Orange,Fit,Tuning,39
+2023-08-11,68,Orange,Fit,Tuning,40
+2023-08-12,61,Orange,Fit,Tuning,41
+2023-08-13,58,Orange,Fit,Tuning,42
+2023-08-14,59,Orange,Fit,Tuning,43
+2023-08-15,70,Orange,Fit,Tuning,44
+2023-08-16,77,Orange,Fit,Tuning,45
+2023-08-17,75,Orange,Fit,Tuning,46
+2023-08-18,71,Orange,Fit,Tuning,47
+2023-08-19,68,Orange,Fit,Tuning,48
+2023-08-20,74,Orange,Fit,Tuning,49
+2023-08-21,83,Orange,Fit,Tuning,50
+2023-08-22,86,Orange,Fit,Tuning,51
+2023-08-23,101,Orange,Fit,Tuning,52
+2023-08-24,107,Orange,Fit,Tuning,53
+2023-08-25,117,Orange,Fit,Tuning,54
+2023-08-26,111,Orange,Fit,Tuning,55
+2023-08-27,122,Orange,Fit,Tuning,56
+2023-08-28,132,Orange,Fit,Tuning,57
+2023-08-29,120,Orange,Fit,Tuning,58
+2023-08-30,142,Orange,Fit,Tuning,59
+2023-08-31,120,Orange,Fit,Tuning,60
+2023-09-01,112,Orange,Fit,Tuning,61
+2023-09-02,104,Orange,Fit,Tuning,62
+2023-09-03,127,Orange,Fit,Tuning,63
+2023-09-04,118,Orange,Fit,Tuning,64
+2023-09-05,119,Orange,Fit,Tuning,65
+2023-09-06,115,Orange,Fit,Tuning,66
+2023-09-07,112,Orange,Fit,Tuning,67
+2023-09-08,110,Orange,Fit,Tuning,68
+2023-09-09,81,Orange,Fit,Tuning,69
+2023-09-10,189,Orange,Fit,Tuning,70
+2023-09-11,118,Orange,Fit,Tuning,71
+2023-09-12,129,Orange,Fit,Tuning,72
+2023-09-13,135,Orange,Fit,Tuning,73
+2023-09-14,150,Orange,Fit,Tuning,74
+2023-09-15,127,Orange,Fit,Tuning,75
+2023-09-16,130,Orange,Fit,Tuning,76
+2023-09-17,118,Orange,Fit,Tuning,77
+2023-09-18,132,Orange,Fit,Tuning,78
+2023-09-19,129,Orange,Fit,Tuning,79
+2023-09-20,138,Orange,Fit,Tuning,80
+2023-09-21,117,Orange,Fit,Tuning,81
+2023-09-22,111,Orange,Fit,Tuning,82
+2023-09-23,127,Orange,Fit,Tuning,83
+2023-09-24,126,Orange,Fit,Tuning,84
+2023-09-25,127,Orange,Fit,Tuning,85
+2023-09-26,135,Orange,Fit,Tuning,86
+2023-09-27,171,Orange,Fit,Tuning,87
+2023-09-28,126,Orange,Fit,Tuning,88
+2023-09-29,126,Orange,Fit,Tuning,89
+2023-09-30,123,Orange,Fit,Tuning,90
+2023-10-01,112,Orange,Fit,Tuning,91
+2023-10-02,92,Orange,Training,Tuning,92
+2023-10-03,114,Orange,Training,Tuning,93
+2023-10-04,94,Orange,Training,Tuning,94
+2023-10-05,116,Orange,Training,Tuning,95
+2023-10-06,124,Orange,Training,Tuning,96
+2023-10-07,115,Orange,Training,Tuning,97
+2023-10-08,128,Orange,Training,Tuning,98
+2023-10-09,117,Orange,Training,Tuning,99
+2023-10-10,99,Orange,Training,Tuning,100
+2023-10-11,92,Orange,Training,Tuning,101
+2023-10-12,107,Orange,Training,Tuning,102
+2023-10-13,92,Orange,Training,Tuning,103
+2023-10-14,96,Orange,Training,Tuning,104
+2023-10-15,91,Orange,Training,Tuning,105
+2023-10-16,91,Orange,Training,Tuning,106
+2023-10-17,99,Orange,Training,Tuning,107
+2023-10-18,102,Orange,Training,Tuning,108
+2023-10-19,102,Orange,Training,Tuning,109
+2023-10-20,103,Orange,Training,Tuning,110
+2023-10-21,104,Orange,Training,Tuning,111
+2023-10-22,86,Orange,Training,Tuning,112
+2023-10-23,77,Orange,Training,Tuning,113
+2023-10-24,64,Orange,Training,Tuning,114
+2023-10-25,60,Orange,Training,Tuning,115
+2023-10-26,68,Orange,Training,Tuning,116
+2023-10-27,68,Orange,Training,Tuning,117
+2023-10-28,70,Orange,Training,Tuning,118
+2023-10-29,67,Orange,Training,Tuning,119
+2023-10-30,74,Orange,Eval,Fit,120
+2023-10-31,76,Orange,Eval,Fit,121
+2023-11-01,66,Orange,Eval,Fit,122
+2023-11-02,63,Orange,Eval,Fit,123
+2023-11-03,59,Orange,Eval,Fit,124
+2023-11-04,53,Orange,Eval,Fit,125
+2023-11-05,56,Orange,Eval,Fit,126
+2023-11-06,51,Orange,Eval,Fit,127
+2023-11-07,127,Orange,Eval,Fit,128
+2023-11-08,49,Orange,Eval,Fit,129
+2023-11-09,76,Orange,Eval,Fit,130
+2023-11-10,70,Orange,Eval,Fit,131
+2023-11-11,67,Orange,Eval,Fit,132
+2023-11-12,70,Orange,Eval,Fit,133
+2023-11-13,65,Orange,Eval,Fit,134
+2023-11-14,67,Orange,Eval,Fit,135
+2023-11-15,64,Orange,Eval,Fit,136
+2023-11-16,71,Orange,Eval,Fit,137
+2023-11-17,80,Orange,Eval,Fit,138
+2023-11-18,81,Orange,Eval,Fit,139
+2023-11-19,81,Orange,Eval,Fit,140
+2023-11-20,87,Orange,Eval,Fit,141
+2023-11-21,86,Orange,Eval,Fit,142
+2023-11-22,73,Orange,Eval,Fit,143
+2023-11-23,74,Orange,Eval,Fit,144
+2023-11-24,83,Orange,Eval,Fit,145
+2023-11-25,106,Orange,Eval,Fit,146
+2023-11-26,114,Orange,Eval,Fit,147
+2023-11-27,114,Orange,Eval,Fit,148
+2023-11-28,120,Orange,Eval,Fit,149
+2023-11-29,123,Orange,Eval,Fit,150
+2023-11-30,118,Orange,Eval,Fit,151
+2023-12-01,116,Orange,Eval,Fit,152
+2023-12-02,108,Orange,Eval,Fit,153
+2023-12-03,112,Orange,Eval,Fit,154
+2023-12-04,114,Orange,Eval,Fit,155
+2023-12-05,122,Orange,Eval,Fit,156
+2023-12-06,117,Orange,Eval,Fit,157
+2023-12-07,120,Orange,Eval,Fit,158
+2023-12-08,113,Orange,Eval,Fit,159
+2023-12-09,117,Orange,Eval,Fit,160
+2023-12-10,125,Orange,Eval,Fit,161
+2023-12-11,120,Orange,Eval,Fit,162
+2023-12-12,142,Orange,Eval,Fit,163
+2023-12-13,169,Orange,Eval,Fit,164
+2023-12-14,169,Orange,Eval,Fit,165
+2023-12-15,148,Orange,Eval,Fit,166
+2023-12-16,150,Orange,Eval,Fit,167
+2023-12-17,123,Orange,Eval,Fit,168
+2023-12-18,118,Orange,Eval,Fit,169
+2023-12-19,113,Orange,Eval,Fit,170
+2023-12-20,185,Orange,Eval,Fit,171
+2023-12-21,193,Orange,Eval,Fit,172
+2023-12-22,195,Orange,Eval,Fit,173
+2023-12-23,197,Orange,Eval,Fit,174
+2023-12-24,210,Orange,Eval,Fit,175
+2023-12-25,217,Orange,Eval,Fit,176
+2023-12-26,239,Orange,Eval,Fit,177
+2023-12-27,240,Orange,Eval,Fit,178
+2023-12-28,250,Orange,Eval,Fit,179
+2023-12-29,249,Orange,Eval,Fit,180
+2023-12-30,253,Orange,Eval,Fit,181
+2023-12-31,235,Orange,Eval,Fit,182
+2024-01-01,242,Orange,Eval,Fit,183
+2024-01-02,251,Orange,Eval,Fit,184
+2024-01-03,239,Orange,Eval,Fit,185
+2024-01-04,232,Orange,Eval,Fit,186
+2024-01-05,213,Orange,Eval,Fit,187
+2024-01-06,206,Orange,Eval,Fit,188
+2024-01-07,212,Orange,Eval,Fit,189
+2024-01-08,227,Orange,Eval,Fit,190
+2024-01-09,217,Orange,Eval,Fit,191
+2024-01-10,185,Orange,Eval,Fit,192
+2024-01-11,225,Orange,Eval,Fit,193
+2024-01-12,226,Orange,Eval,Fit,194
+2024-01-13,226,Orange,Eval,Fit,195
+2024-01-14,222,Orange,Eval,Fit,196
+2024-01-15,214,Orange,Eval,Fit,197
+2024-01-16,192,Orange,Eval,Fit,198
+2024-01-17,195,Orange,Eval,Fit,199
+2024-01-18,197,Orange,Eval,Fit,200
+2024-01-19,180,Orange,Eval,Fit,201
+2024-01-20,179,Orange,Eval,Fit,202
+2024-01-21,180,Orange,Eval,Fit,203
+2024-01-22,175,Orange,Eval,Fit,204
+2024-01-23,170,Orange,Eval,Fit,205
+2024-01-24,173,Orange,Eval,Fit,206
+2024-01-25,153,Orange,Eval,Fit,207
+2024-01-26,145,Orange,Eval,Fit,208
+2024-01-27,137,Orange,Eval,Fit,209
+2024-01-28,121,Orange,Eval,Fit,210
+2024-01-29,118,Orange,Eval,Fit,211
+2024-01-30,140,Orange,Eval,Fit,212
+2024-01-31,135,Orange,Eval,Fit,213
+2024-02-01,140,Orange,Eval,Fit,214
+2024-02-02,132,Orange,Eval,Fit,215
+2024-02-03,133,Orange,Eval,Fit,216
+2024-02-04,103,Orange,Eval,Fit,217
+2024-02-05,104,Orange,Eval,Fit,218
+2024-02-06,113,Orange,Eval,Fit,219
+2024-02-07,133,Orange,Eval,Fit,220
+2024-02-08,132,Orange,Eval,Fit,221
+2024-02-09,128,Orange,Eval,Fit,222
+2024-02-10,130,Orange,Eval,Fit,223
+2024-02-11,121,Orange,Eval,Fit,224
+2024-02-12,121,Orange,Eval,Fit,225
+2024-02-13,118,Orange,Eval,Fit,226
+2024-02-14,107,Orange,Eval,Fit,227
+2024-02-15,109,Orange,Eval,Fit,228
+2024-02-16,111,Orange,Eval,Fit,229
+2024-02-17,84,Orange,Eval,Fit,230
+2024-02-18,69,Orange,Eval,Fit,231
+2024-02-19,68,Orange,Eval,Fit,232
+2024-02-20,70,Orange,Eval,Fit,233
+2024-02-21,85,Orange,Eval,Fit,234
+2024-02-22,68,Orange,Eval,Fit,235
+2024-02-23,68,Orange,Eval,Fit,236
+2024-02-24,68,Orange,Eval,Fit,237
+2024-02-25,70,Orange,Eval,Fit,238
+2024-02-26,64,Orange,Eval,Fit,239
+2024-02-27,72,Orange,Eval,Fit,240
+2024-02-28,69,Orange,Eval,Fit,241
+2024-02-29,71,Orange,Eval,Fit,242
+2024-03-01,68,Orange,Eval,Fit,243
+2024-03-02,59,Orange,Eval,Fit,244
+2024-03-03,65,Orange,Eval,Fit,245
+2024-03-04,63,Orange,Eval,Fit,246
+2024-03-05,60,Orange,Eval,Fit,247
+2024-03-06,58,Orange,Eval,Fit,248
+2024-03-07,49,Orange,Eval,Fit,249
+2024-03-08,54,Orange,Eval,Fit,250
+2024-03-09,54,Orange,Eval,Fit,251
+2024-03-10,51,Orange,Eval,Fit,252
+2024-03-11,48,Orange,Eval,Fit,253
+2024-03-12,37,Orange,Eval,Fit,254
+2024-03-13,47,Orange,Eval,Fit,255
+2024-03-14,49,Orange,Eval,Fit,256
+2024-03-15,53,Orange,Eval,Fit,257
+2024-03-16,43,Orange,Eval,Fit,258
+2024-03-17,40,Orange,Eval,Fit,259
+2024-03-18,41,Orange,Eval,Fit,260
+2024-03-19,19,Orange,Eval,Fit,261
+2024-03-20,53,Orange,Eval,Fit,262
+2024-03-21,51,Orange,Eval,Fit,263
+2024-03-22,50,Orange,Eval,Fit,264
+2024-03-23,44,Orange,Eval,Fit,265
+2024-03-24,40,Orange,Eval,Fit,266
+2024-03-25,35,Orange,Eval,Fit,267
+2024-03-26,37,Orange,Eval,Fit,268
+2024-03-27,35,Orange,Eval,Fit,269
+2024-03-28,32,Orange,Eval,Fit,270
+2024-03-29,40,Orange,Eval,Fit,271
+2024-03-30,37,Orange,Eval,Fit,272
+2024-03-31,26,Orange,Eval,Fit,273
+2024-04-01,28,Orange,Eval,Fit,274
+2024-04-02,30,Orange,Eval,Fit,275
+2024-04-03,39,Orange,Eval,Fit,276
+2024-04-04,36,Orange,Eval,Fit,277
+2024-04-05,34,Orange,Eval,Fit,278
+2024-04-06,36,Orange,Eval,Fit,279
+2024-04-07,38,Orange,Eval,Fit,280
+2024-04-08,35,Orange,Eval,Fit,281
+2024-04-09,32,Orange,Eval,Fit,282
+2024-04-10,33,Orange,Eval,Fit,283
+2024-04-11,29,Orange,Eval,Fit,284
+2024-04-12,26,Orange,Eval,Fit,285
+2024-04-13,28,Orange,Eval,Fit,286
+2024-04-14,21,Orange,Eval,Fit,287
+2024-04-15,22,Orange,Eval,Fit,288
+2024-04-16,25,Orange,Eval,Fit,289
+2024-04-17,23,Orange,Eval,Fit,290
+2024-04-18,22,Orange,Eval,Fit,291
+2024-04-19,21,Orange,Eval,Fit,292
+2024-04-20,19,Orange,Eval,Fit,293
+2024-04-21,26,Orange,Eval,Fit,294
+2024-04-22,34,Orange,Eval,Fit,295
+2024-04-23,28,Orange,Eval,Fit,296
+2024-04-24,28,Orange,Eval,Fit,297
+2024-04-25,31,Orange,Eval,Fit,298
+2024-04-26,29,Orange,Eval,Fit,299
+2024-04-27,30,Orange,Eval,Fit,300
+2024-04-28,26,Orange,Eval,Fit,301
+2024-04-29,26,Orange,Eval,Fit,302
+2024-04-30,24,Orange,Eval,Fit,303
+2024-05-01,23,Orange,Eval,Fit,304
+2024-05-02,22,Orange,Eval,Fit,305
+2024-05-03,20,Orange,Eval,Fit,306
+2024-05-04,20,Orange,Eval,Fit,307
+2024-05-05,14,Orange,Eval,Fit,308
+2024-05-06,17,Orange,Eval,Fit,309
+2024-05-07,17,Orange,Eval,Fit,310
+2024-05-08,11,Orange,Eval,Fit,311
+2024-05-09,15,Orange,Eval,Fit,312
+2024-05-10,16,Orange,Eval,Fit,313
+2024-05-11,15,Orange,Eval,Fit,314
+2024-05-12,12,Orange,Eval,Eval,315
+2024-05-13,15,Orange,Eval,Eval,316
+2024-05-14,15,Orange,Eval,Eval,317
+2024-05-15,17,Orange,Eval,Eval,318
+2024-05-16,14,Orange,Eval,Eval,319
+2024-05-17,14,Orange,Eval,Eval,320
+2024-05-18,18,Orange,Eval,Eval,321
+2024-05-19,14,Orange,Eval,Eval,322
+2024-05-20,13,Orange,Eval,Eval,323
+2024-05-21,12,Orange,Eval,Eval,324
+2024-05-22,25,Orange,Eval,Eval,325
+2024-05-23,27,Orange,Eval,Eval,326
+2024-05-24,25,Orange,Eval,Eval,327
+2024-05-25,23,Orange,Eval,Eval,328
+2024-05-26,30,Orange,Eval,Eval,329
+2024-05-27,27,Orange,Eval,Eval,330
+2024-05-28,26,Orange,Eval,Eval,331
+2024-05-29,30,Orange,Eval,Eval,332
+2024-05-30,35,Orange,Eval,Eval,333
+2024-05-31,33,Orange,Eval,Eval,334
+2024-06-01,29,Orange,Eval,Eval,335
+2024-06-02,20,Orange,Eval,Eval,336
+2024-06-03,23,Orange,Eval,Eval,337
+2024-06-04,25,Orange,Eval,Eval,338
+2024-06-05,36,Orange,Eval,Eval,339
+2024-06-06,39,Orange,Eval,Eval,340
+2024-06-07,35,Orange,Eval,Eval,341
+2024-06-08,24,Orange,Eval,Eval,342
+2024-06-09,37,Orange,Eval,Eval,343
+2024-06-10,39,Orange,Eval,Eval,344
+2024-06-11,41,Orange,Eval,Eval,345
+2024-06-12,41,Orange,Eval,Eval,346
+2024-06-13,35,Orange,Eval,Eval,347
+2024-06-14,33,Orange,Eval,Eval,348
+2024-06-15,41,Orange,Eval,Eval,349
+2024-06-16,32,Orange,Eval,Eval,350
+2024-06-17,26,Orange,Eval,Eval,351
+2024-06-18,31,Orange,Eval,Eval,352
+2024-06-19,43,Orange,Eval,Eval,353
+2024-06-20,56,Orange,Eval,Eval,354
+2024-06-21,50,Orange,Eval,Eval,355
+2024-06-22,57,Orange,Eval,Eval,356
+2024-06-23,56,Orange,Eval,Eval,357
+2024-06-24,54,Orange,Eval,Eval,358
+2024-06-25,58,Orange,Eval,Eval,359
+2024-06-26,60,Orange,Eval,Eval,360
+2024-06-27,61,Orange,Eval,Eval,361
+2024-06-28,64,Orange,Eval,Eval,362
+2024-06-29,61,Orange,Eval,Eval,363
+2024-06-30,58,Orange,Eval,Eval,364
+2024-07-01,59,Orange,Eval,Eval,365
+2024-07-02,60,Orange,Eval,Eval,366
+2024-07-03,86,Orange,Eval,Eval,367
+2024-07-04,85,Orange,Eval,Eval,368
+2024-07-05,82,Orange,Eval,Eval,369
+2024-07-06,85,Orange,Eval,Eval,370
+2024-07-07,85,Orange,Eval,Eval,371
+2024-07-08,91,Orange,Eval,Eval,372
+2024-07-09,82,Orange,Eval,Eval,373
+2024-07-10,90,Orange,Eval,Eval,374
+2024-07-11,81,Orange,Eval,Eval,375
+2024-07-12,86,Orange,Eval,Eval,376
+2024-07-13,73,Orange,Eval,Eval,377
+2024-07-14,59,Orange,Eval,Eval,378
+2024-07-15,71,Orange,Eval,Eval,379
+2024-07-16,76,Orange,Eval,Eval,380
+2024-07-17,99,Orange,Eval,Eval,381
+2024-07-18,97,Orange,Eval,Eval,382
+2024-07-19,88,Orange,Eval,Eval,383
+2024-07-20,100,Orange,Eval,Eval,384
+2024-07-21,107,Orange,Eval,Eval,385
+2024-07-22,109,Orange,Eval,Eval,386
+2024-07-23,121,Orange,Eval,Eval,387
+2024-07-24,127,Orange,Eval,Eval,388
+2024-07-25,136,Orange,Eval,Eval,389
+2024-07-26,124,Orange,Eval,Eval,390
+2024-07-27,130,Orange,Eval,Eval,391
+2024-07-28,105,Orange,Eval,Eval,392
+2024-07-29,125,Orange,Eval,Eval,393
+2024-07-30,128,Orange,Eval,Eval,394
+2024-07-31,144,Orange,Eval,Eval,395
+2023-07-03,48,San Diego,Fit,Tuning,1
+2023-07-04,51,San Diego,Fit,Tuning,2
+2023-07-05,49,San Diego,Fit,Tuning,3
+2023-07-06,45,San Diego,Fit,Tuning,4
+2023-07-07,53,San Diego,Fit,Tuning,5
+2023-07-08,49,San Diego,Fit,Tuning,6
+2023-07-09,62,San Diego,Fit,Tuning,7
+2023-07-10,48,San Diego,Fit,Tuning,8
+2023-07-11,62,San Diego,Fit,Tuning,9
+2023-07-12,58,San Diego,Fit,Tuning,10
+2023-07-13,51,San Diego,Fit,Tuning,11
+2023-07-14,76,San Diego,Fit,Tuning,12
+2023-07-15,62,San Diego,Fit,Tuning,13
+2023-07-16,62,San Diego,Fit,Tuning,14
+2023-07-17,67,San Diego,Fit,Tuning,15
+2023-07-18,68,San Diego,Fit,Tuning,16
+2023-07-19,63,San Diego,Fit,Tuning,17
+2023-07-20,66,San Diego,Fit,Tuning,18
+2023-07-21,63,San Diego,Fit,Tuning,19
+2023-07-22,60,San Diego,Fit,Tuning,20
+2023-07-23,72,San Diego,Fit,Tuning,21
+2023-07-24,71,San Diego,Fit,Tuning,22
+2023-07-25,77,San Diego,Fit,Tuning,23
+2023-07-26,76,San Diego,Fit,Tuning,24
+2023-07-27,85,San Diego,Fit,Tuning,25
+2023-07-28,92,San Diego,Fit,Tuning,26
+2023-07-29,88,San Diego,Fit,Tuning,27
+2023-07-30,85,San Diego,Fit,Tuning,28
+2023-07-31,90,San Diego,Fit,Tuning,29
+2023-08-01,90,San Diego,Fit,Tuning,30
+2023-08-02,84,San Diego,Fit,Tuning,31
+2023-08-03,95,San Diego,Fit,Tuning,32
+2023-08-04,87,San Diego,Fit,Tuning,33
+2023-08-05,91,San Diego,Fit,Tuning,34
+2023-08-06,104,San Diego,Fit,Tuning,35
+2023-08-07,108,San Diego,Fit,Tuning,36
+2023-08-08,98,San Diego,Fit,Tuning,37
+2023-08-09,118,San Diego,Fit,Tuning,38
+2023-08-10,113,San Diego,Fit,Tuning,39
+2023-08-11,104,San Diego,Fit,Tuning,40
+2023-08-12,104,San Diego,Fit,Tuning,41
+2023-08-13,104,San Diego,Fit,Tuning,42
+2023-08-14,112,San Diego,Fit,Tuning,43
+2023-08-15,128,San Diego,Fit,Tuning,44
+2023-08-16,142,San Diego,Fit,Tuning,45
+2023-08-17,166,San Diego,Fit,Tuning,46
+2023-08-18,166,San Diego,Fit,Tuning,47
+2023-08-19,161,San Diego,Fit,Tuning,48
+2023-08-20,155,San Diego,Fit,Tuning,49
+2023-08-21,156,San Diego,Fit,Tuning,50
+2023-08-22,145,San Diego,Fit,Tuning,51
+2023-08-23,143,San Diego,Fit,Tuning,52
+2023-08-24,150,San Diego,Fit,Tuning,53
+2023-08-25,161,San Diego,Fit,Tuning,54
+2023-08-26,152,San Diego,Fit,Tuning,55
+2023-08-27,162,San Diego,Fit,Tuning,56
+2023-08-28,171,San Diego,Fit,Tuning,57
+2023-08-29,172,San Diego,Fit,Tuning,58
+2023-08-30,174,San Diego,Fit,Tuning,59
+2023-08-31,165,San Diego,Fit,Tuning,60
+2023-09-01,167,San Diego,Fit,Tuning,61
+2023-09-02,166,San Diego,Fit,Tuning,62
+2023-09-03,196,San Diego,Fit,Tuning,63
+2023-09-04,154,San Diego,Fit,Tuning,64
+2023-09-05,157,San Diego,Fit,Tuning,65
+2023-09-06,162,San Diego,Fit,Tuning,66
+2023-09-07,167,San Diego,Fit,Tuning,67
+2023-09-08,162,San Diego,Fit,Tuning,68
+2023-09-09,183,San Diego,Fit,Tuning,69
+2023-09-10,185,San Diego,Fit,Tuning,70
+2023-09-11,174,San Diego,Fit,Tuning,71
+2023-09-12,188,San Diego,Fit,Tuning,72
+2023-09-13,177,San Diego,Fit,Tuning,73
+2023-09-14,168,San Diego,Fit,Tuning,74
+2023-09-15,177,San Diego,Fit,Tuning,75
+2023-09-16,169,San Diego,Fit,Tuning,76
+2023-09-17,176,San Diego,Fit,Tuning,77
+2023-09-18,185,San Diego,Fit,Tuning,78
+2023-09-19,192,San Diego,Fit,Tuning,79
+2023-09-20,178,San Diego,Fit,Tuning,80
+2023-09-21,171,San Diego,Fit,Tuning,81
+2023-09-22,185,San Diego,Fit,Tuning,82
+2023-09-23,181,San Diego,Fit,Tuning,83
+2023-09-24,181,San Diego,Fit,Tuning,84
+2023-09-25,216,San Diego,Fit,Tuning,85
+2023-09-26,176,San Diego,Fit,Tuning,86
+2023-09-27,191,San Diego,Fit,Tuning,87
+2023-09-28,172,San Diego,Fit,Tuning,88
+2023-09-29,171,San Diego,Fit,Tuning,89
+2023-09-30,162,San Diego,Fit,Tuning,90
+2023-10-01,162,San Diego,Fit,Tuning,91
+2023-10-02,149,San Diego,Training,Tuning,92
+2023-10-03,159,San Diego,Training,Tuning,93
+2023-10-04,160,San Diego,Training,Tuning,94
+2023-10-05,158,San Diego,Training,Tuning,95
+2023-10-06,160,San Diego,Training,Tuning,96
+2023-10-07,158,San Diego,Training,Tuning,97
+2023-10-08,152,San Diego,Training,Tuning,98
+2023-10-09,142,San Diego,Training,Tuning,99
+2023-10-10,120,San Diego,Training,Tuning,100
+2023-10-11,124,San Diego,Training,Tuning,101
+2023-10-12,120,San Diego,Training,Tuning,102
+2023-10-13,126,San Diego,Training,Tuning,103
+2023-10-14,123,San Diego,Training,Tuning,104
+2023-10-15,126,San Diego,Training,Tuning,105
+2023-10-16,137,San Diego,Training,Tuning,106
+2023-10-17,133,San Diego,Training,Tuning,107
+2023-10-18,119,San Diego,Training,Tuning,108
+2023-10-19,112,San Diego,Training,Tuning,109
+2023-10-20,111,San Diego,Training,Tuning,110
+2023-10-21,121,San Diego,Training,Tuning,111
+2023-10-22,147,San Diego,Training,Tuning,112
+2023-10-23,126,San Diego,Training,Tuning,113
+2023-10-24,114,San Diego,Training,Tuning,114
+2023-10-25,111,San Diego,Training,Tuning,115
+2023-10-26,109,San Diego,Training,Tuning,116
+2023-10-27,109,San Diego,Training,Tuning,117
+2023-10-28,111,San Diego,Training,Tuning,118
+2023-10-29,117,San Diego,Training,Tuning,119
+2023-10-30,105,San Diego,Eval,Fit,120
+2023-10-31,101,San Diego,Eval,Fit,121
+2023-11-01,96,San Diego,Eval,Fit,122
+2023-11-02,101,San Diego,Eval,Fit,123
+2023-11-03,111,San Diego,Eval,Fit,124
+2023-11-04,102,San Diego,Eval,Fit,125
+2023-11-05,98,San Diego,Eval,Fit,126
+2023-11-06,103,San Diego,Eval,Fit,127
+2023-11-07,102,San Diego,Eval,Fit,128
+2023-11-08,88,San Diego,Eval,Fit,129
+2023-11-09,102,San Diego,Eval,Fit,130
+2023-11-10,107,San Diego,Eval,Fit,131
+2023-11-11,106,San Diego,Eval,Fit,132
+2023-11-12,105,San Diego,Eval,Fit,133
+2023-11-13,102,San Diego,Eval,Fit,134
+2023-11-14,109,San Diego,Eval,Fit,135
+2023-11-15,102,San Diego,Eval,Fit,136
+2023-11-16,104,San Diego,Eval,Fit,137
+2023-11-17,103,San Diego,Eval,Fit,138
+2023-11-18,110,San Diego,Eval,Fit,139
+2023-11-19,121,San Diego,Eval,Fit,140
+2023-11-20,122,San Diego,Eval,Fit,141
+2023-11-21,136,San Diego,Eval,Fit,142
+2023-11-22,124,San Diego,Eval,Fit,143
+2023-11-23,111,San Diego,Eval,Fit,144
+2023-11-24,107,San Diego,Eval,Fit,145
+2023-11-25,139,San Diego,Eval,Fit,146
+2023-11-26,138,San Diego,Eval,Fit,147
+2023-11-27,170,San Diego,Eval,Fit,148
+2023-11-28,149,San Diego,Eval,Fit,149
+2023-11-29,148,San Diego,Eval,Fit,150
+2023-11-30,148,San Diego,Eval,Fit,151
+2023-12-01,138,San Diego,Eval,Fit,152
+2023-12-02,142,San Diego,Eval,Fit,153
+2023-12-03,131,San Diego,Eval,Fit,154
+2023-12-04,152,San Diego,Eval,Fit,155
+2023-12-05,148,San Diego,Eval,Fit,156
+2023-12-06,149,San Diego,Eval,Fit,157
+2023-12-07,149,San Diego,Eval,Fit,158
+2023-12-08,159,San Diego,Eval,Fit,159
+2023-12-09,153,San Diego,Eval,Fit,160
+2023-12-10,145,San Diego,Eval,Fit,161
+2023-12-11,158,San Diego,Eval,Fit,162
+2023-12-12,153,San Diego,Eval,Fit,163
+2023-12-13,157,San Diego,Eval,Fit,164
+2023-12-14,159,San Diego,Eval,Fit,165
+2023-12-15,154,San Diego,Eval,Fit,166
+2023-12-16,155,San Diego,Eval,Fit,167
+2023-12-17,125,San Diego,Eval,Fit,168
+2023-12-18,135,San Diego,Eval,Fit,169
+2023-12-19,148,San Diego,Eval,Fit,170
+2023-12-20,198,San Diego,Eval,Fit,171
+2023-12-21,200,San Diego,Eval,Fit,172
+2023-12-22,209,San Diego,Eval,Fit,173
+2023-12-23,210,San Diego,Eval,Fit,174
+2023-12-24,218,San Diego,Eval,Fit,175
+2023-12-25,215,San Diego,Eval,Fit,176
+2023-12-26,218,San Diego,Eval,Fit,177
+2023-12-27,219,San Diego,Eval,Fit,178
+2023-12-28,239,San Diego,Eval,Fit,179
+2023-12-29,242,San Diego,Eval,Fit,180
+2023-12-30,231,San Diego,Eval,Fit,181
+2023-12-31,235,San Diego,Eval,Fit,182
+2024-01-01,238,San Diego,Eval,Fit,183
+2024-01-02,249,San Diego,Eval,Fit,184
+2024-01-03,271,San Diego,Eval,Fit,185
+2024-01-04,275,San Diego,Eval,Fit,186
+2024-01-05,279,San Diego,Eval,Fit,187
+2024-01-06,234,San Diego,Eval,Fit,188
+2024-01-07,224,San Diego,Eval,Fit,189
+2024-01-08,263,San Diego,Eval,Fit,190
+2024-01-09,255,San Diego,Eval,Fit,191
+2024-01-10,249,San Diego,Eval,Fit,192
+2024-01-11,247,San Diego,Eval,Fit,193
+2024-01-12,233,San Diego,Eval,Fit,194
+2024-01-13,220,San Diego,Eval,Fit,195
+2024-01-14,218,San Diego,Eval,Fit,196
+2024-01-15,218,San Diego,Eval,Fit,197
+2024-01-16,226,San Diego,Eval,Fit,198
+2024-01-17,228,San Diego,Eval,Fit,199
+2024-01-18,247,San Diego,Eval,Fit,200
+2024-01-19,229,San Diego,Eval,Fit,201
+2024-01-20,229,San Diego,Eval,Fit,202
+2024-01-21,226,San Diego,Eval,Fit,203
+2024-01-22,224,San Diego,Eval,Fit,204
+2024-01-23,228,San Diego,Eval,Fit,205
+2024-01-24,218,San Diego,Eval,Fit,206
+2024-01-25,215,San Diego,Eval,Fit,207
+2024-01-26,200,San Diego,Eval,Fit,208
+2024-01-27,197,San Diego,Eval,Fit,209
+2024-01-28,193,San Diego,Eval,Fit,210
+2024-01-29,194,San Diego,Eval,Fit,211
+2024-01-30,187,San Diego,Eval,Fit,212
+2024-01-31,189,San Diego,Eval,Fit,213
+2024-02-01,189,San Diego,Eval,Fit,214
+2024-02-02,180,San Diego,Eval,Fit,215
+2024-02-03,179,San Diego,Eval,Fit,216
+2024-02-04,176,San Diego,Eval,Fit,217
+2024-02-05,169,San Diego,Eval,Fit,218
+2024-02-06,166,San Diego,Eval,Fit,219
+2024-02-07,175,San Diego,Eval,Fit,220
+2024-02-08,175,San Diego,Eval,Fit,221
+2024-02-09,143,San Diego,Eval,Fit,222
+2024-02-10,142,San Diego,Eval,Fit,223
+2024-02-11,135,San Diego,Eval,Fit,224
+2024-02-12,136,San Diego,Eval,Fit,225
+2024-02-13,138,San Diego,Eval,Fit,226
+2024-02-14,134,San Diego,Eval,Fit,227
+2024-02-15,134,San Diego,Eval,Fit,228
+2024-02-16,134,San Diego,Eval,Fit,229
+2024-02-17,134,San Diego,Eval,Fit,230
+2024-02-18,117,San Diego,Eval,Fit,231
+2024-02-19,106,San Diego,Eval,Fit,232
+2024-02-20,101,San Diego,Eval,Fit,233
+2024-02-21,106,San Diego,Eval,Fit,234
+2024-02-22,90,San Diego,Eval,Fit,235
+2024-02-23,98,San Diego,Eval,Fit,236
+2024-02-24,97,San Diego,Eval,Fit,237
+2024-02-25,94,San Diego,Eval,Fit,238
+2024-02-26,106,San Diego,Eval,Fit,239
+2024-02-27,102,San Diego,Eval,Fit,240
+2024-02-28,117,San Diego,Eval,Fit,241
+2024-02-29,113,San Diego,Eval,Fit,242
+2024-03-01,106,San Diego,Eval,Fit,243
+2024-03-02,85,San Diego,Eval,Fit,244
+2024-03-03,83,San Diego,Eval,Fit,245
+2024-03-04,92,San Diego,Eval,Fit,246
+2024-03-05,88,San Diego,Eval,Fit,247
+2024-03-06,74,San Diego,Eval,Fit,248
+2024-03-07,73,San Diego,Eval,Fit,249
+2024-03-08,68,San Diego,Eval,Fit,250
+2024-03-09,68,San Diego,Eval,Fit,251
+2024-03-10,59,San Diego,Eval,Fit,252
+2024-03-11,59,San Diego,Eval,Fit,253
+2024-03-12,62,San Diego,Eval,Fit,254
+2024-03-13,61,San Diego,Eval,Fit,255
+2024-03-14,67,San Diego,Eval,Fit,256
+2024-03-15,69,San Diego,Eval,Fit,257
+2024-03-16,65,San Diego,Eval,Fit,258
+2024-03-17,68,San Diego,Eval,Fit,259
+2024-03-18,73,San Diego,Eval,Fit,260
+2024-03-19,74,San Diego,Eval,Fit,261
+2024-03-20,69,San Diego,Eval,Fit,262
+2024-03-21,69,San Diego,Eval,Fit,263
+2024-03-22,66,San Diego,Eval,Fit,264
+2024-03-23,56,San Diego,Eval,Fit,265
+2024-03-24,57,San Diego,Eval,Fit,266
+2024-03-25,53,San Diego,Eval,Fit,267
+2024-03-26,52,San Diego,Eval,Fit,268
+2024-03-27,45,San Diego,Eval,Fit,269
+2024-03-28,46,San Diego,Eval,Fit,270
+2024-03-29,39,San Diego,Eval,Fit,271
+2024-03-30,37,San Diego,Eval,Fit,272
+2024-03-31,28,San Diego,Eval,Fit,273
+2024-04-01,29,San Diego,Eval,Fit,274
+2024-04-02,23,San Diego,Eval,Fit,275
+2024-04-03,37,San Diego,Eval,Fit,276
+2024-04-04,40,San Diego,Eval,Fit,277
+2024-04-05,39,San Diego,Eval,Fit,278
+2024-04-06,36,San Diego,Eval,Fit,279
+2024-04-07,31,San Diego,Eval,Fit,280
+2024-04-08,34,San Diego,Eval,Fit,281
+2024-04-09,37,San Diego,Eval,Fit,282
+2024-04-10,35,San Diego,Eval,Fit,283
+2024-04-11,32,San Diego,Eval,Fit,284
+2024-04-12,35,San Diego,Eval,Fit,285
+2024-04-13,40,San Diego,Eval,Fit,286
+2024-04-14,38,San Diego,Eval,Fit,287
+2024-04-15,40,San Diego,Eval,Fit,288
+2024-04-16,37,San Diego,Eval,Fit,289
+2024-04-17,35,San Diego,Eval,Fit,290
+2024-04-18,30,San Diego,Eval,Fit,291
+2024-04-19,30,San Diego,Eval,Fit,292
+2024-04-20,35,San Diego,Eval,Fit,293
+2024-04-21,37,San Diego,Eval,Fit,294
+2024-04-22,31,San Diego,Eval,Fit,295
+2024-04-23,31,San Diego,Eval,Fit,296
+2024-04-24,37,San Diego,Eval,Fit,297
+2024-04-25,30,San Diego,Eval,Fit,298
+2024-04-26,26,San Diego,Eval,Fit,299
+2024-04-27,32,San Diego,Eval,Fit,300
+2024-04-28,17,San Diego,Eval,Fit,301
+2024-04-29,23,San Diego,Eval,Fit,302
+2024-04-30,18,San Diego,Eval,Fit,303
+2024-05-01,5,San Diego,Eval,Fit,304
+2024-05-02,7,San Diego,Eval,Fit,305
+2024-05-03,5,San Diego,Eval,Fit,306
+2024-05-04,5,San Diego,Eval,Fit,307
+2024-05-05,2,San Diego,Eval,Fit,308
+2024-05-06,4,San Diego,Eval,Fit,309
+2024-05-07,5,San Diego,Eval,Fit,310
+2024-05-08,8,San Diego,Eval,Fit,311
+2024-05-09,5,San Diego,Eval,Fit,312
+2024-05-10,6,San Diego,Eval,Fit,313
+2024-05-11,3,San Diego,Eval,Fit,314
+2024-05-12,4,San Diego,Eval,Eval,315
+2024-05-13,2,San Diego,Eval,Eval,316
+2024-05-14,4,San Diego,Eval,Eval,317
+2024-05-15,4,San Diego,Eval,Eval,318
+2024-05-16,5,San Diego,Eval,Eval,319
+2024-05-17,4,San Diego,Eval,Eval,320
+2024-05-18,4,San Diego,Eval,Eval,321
+2024-05-19,3,San Diego,Eval,Eval,322
+2024-05-20,6,San Diego,Eval,Eval,323
+2024-05-21,10,San Diego,Eval,Eval,324
+2024-05-22,9,San Diego,Eval,Eval,325
+2024-05-23,8,San Diego,Eval,Eval,326
+2024-05-24,8,San Diego,Eval,Eval,327
+2024-05-25,5,San Diego,Eval,Eval,328
+2024-05-26,7,San Diego,Eval,Eval,329
+2024-05-27,5,San Diego,Eval,Eval,330
+2024-05-28,5,San Diego,Eval,Eval,331
+2024-05-29,4,San Diego,Eval,Eval,332
+2024-05-30,5,San Diego,Eval,Eval,333
+2024-05-31,4,San Diego,Eval,Eval,334
+2024-06-01,6,San Diego,Eval,Eval,335
+2024-06-02,6,San Diego,Eval,Eval,336
+2024-06-03,8,San Diego,Eval,Eval,337
+2024-06-04,8,San Diego,Eval,Eval,338
+2024-06-05,6,San Diego,Eval,Eval,339
+2024-06-06,10,San Diego,Eval,Eval,340
+2024-06-07,8,San Diego,Eval,Eval,341
+2024-06-08,11,San Diego,Eval,Eval,342
+2024-06-09,11,San Diego,Eval,Eval,343
+2024-06-10,11,San Diego,Eval,Eval,344
+2024-06-11,8,San Diego,Eval,Eval,345
+2024-06-12,5,San Diego,Eval,Eval,346
+2024-06-13,7,San Diego,Eval,Eval,347
+2024-06-14,8,San Diego,Eval,Eval,348
+2024-06-15,10,San Diego,Eval,Eval,349
+2024-06-16,16,San Diego,Eval,Eval,350
+2024-06-17,18,San Diego,Eval,Eval,351
+2024-06-18,14,San Diego,Eval,Eval,352
+2024-06-19,13,San Diego,Eval,Eval,353
+2024-06-20,13,San Diego,Eval,Eval,354
+2024-06-21,16,San Diego,Eval,Eval,355
+2024-06-22,16,San Diego,Eval,Eval,356
+2024-06-23,16,San Diego,Eval,Eval,357
+2024-06-24,17,San Diego,Eval,Eval,358
+2024-06-25,16,San Diego,Eval,Eval,359
+2024-06-26,47,San Diego,Eval,Eval,360
+2024-06-27,47,San Diego,Eval,Eval,361
+2024-06-28,44,San Diego,Eval,Eval,362
+2024-06-29,46,San Diego,Eval,Eval,363
+2024-06-30,54,San Diego,Eval,Eval,364
+2024-07-01,50,San Diego,Eval,Eval,365
+2024-07-02,54,San Diego,Eval,Eval,366
+2024-07-03,57,San Diego,Eval,Eval,367
+2024-07-04,52,San Diego,Eval,Eval,368
+2024-07-05,59,San Diego,Eval,Eval,369
+2024-07-06,63,San Diego,Eval,Eval,370
+2024-07-07,67,San Diego,Eval,Eval,371
+2024-07-08,74,San Diego,Eval,Eval,372
+2024-07-09,89,San Diego,Eval,Eval,373
+2024-07-10,81,San Diego,Eval,Eval,374
+2024-07-11,76,San Diego,Eval,Eval,375
+2024-07-12,80,San Diego,Eval,Eval,376
+2024-07-13,82,San Diego,Eval,Eval,377
+2024-07-14,96,San Diego,Eval,Eval,378
+2024-07-15,96,San Diego,Eval,Eval,379
+2024-07-16,78,San Diego,Eval,Eval,380
+2024-07-17,121,San Diego,Eval,Eval,381
+2024-07-18,132,San Diego,Eval,Eval,382
+2024-07-19,131,San Diego,Eval,Eval,383
+2024-07-20,146,San Diego,Eval,Eval,384
+2024-07-21,158,San Diego,Eval,Eval,385
+2024-07-22,153,San Diego,Eval,Eval,386
+2024-07-23,152,San Diego,Eval,Eval,387
+2024-07-24,159,San Diego,Eval,Eval,388
+2024-07-25,160,San Diego,Eval,Eval,389
+2024-07-26,163,San Diego,Eval,Eval,390
+2024-07-27,165,San Diego,Eval,Eval,391
+2024-07-28,153,San Diego,Eval,Eval,392
+2024-07-29,193,San Diego,Eval,Eval,393
+2023-07-03,34,San Francisco,Fit,Tuning,1
+2023-07-04,39,San Francisco,Fit,Tuning,2
+2023-07-05,40,San Francisco,Fit,Tuning,3
+2023-07-06,38,San Francisco,Fit,Tuning,4
+2023-07-07,32,San Francisco,Fit,Tuning,5
+2023-07-08,29,San Francisco,Fit,Tuning,6
+2023-07-09,32,San Francisco,Fit,Tuning,7
+2023-07-10,30,San Francisco,Fit,Tuning,8
+2023-07-11,42,San Francisco,Fit,Tuning,9
+2023-07-12,47,San Francisco,Fit,Tuning,10
+2023-07-13,43,San Francisco,Fit,Tuning,11
+2023-07-14,35,San Francisco,Fit,Tuning,12
+2023-07-15,37,San Francisco,Fit,Tuning,13
+2023-07-16,39,San Francisco,Fit,Tuning,14
+2023-07-17,40,San Francisco,Fit,Tuning,15
+2023-07-18,36,San Francisco,Fit,Tuning,16
+2023-07-19,42,San Francisco,Fit,Tuning,17
+2023-07-20,39,San Francisco,Fit,Tuning,18
+2023-07-21,36,San Francisco,Fit,Tuning,19
+2023-07-22,40,San Francisco,Fit,Tuning,20
+2023-07-23,41,San Francisco,Fit,Tuning,21
+2023-07-24,37,San Francisco,Fit,Tuning,22
+2023-07-25,28,San Francisco,Fit,Tuning,23
+2023-07-26,28,San Francisco,Fit,Tuning,24
+2023-07-27,33,San Francisco,Fit,Tuning,25
+2023-07-28,39,San Francisco,Fit,Tuning,26
+2023-07-29,40,San Francisco,Fit,Tuning,27
+2023-07-30,39,San Francisco,Fit,Tuning,28
+2023-07-31,42,San Francisco,Fit,Tuning,29
+2023-08-01,43,San Francisco,Fit,Tuning,30
+2023-08-02,43,San Francisco,Fit,Tuning,31
+2023-08-03,39,San Francisco,Fit,Tuning,32
+2023-08-04,43,San Francisco,Fit,Tuning,33
+2023-08-05,37,San Francisco,Fit,Tuning,34
+2023-08-06,40,San Francisco,Fit,Tuning,35
+2023-08-07,42,San Francisco,Fit,Tuning,36
+2023-08-08,41,San Francisco,Fit,Tuning,37
+2023-08-09,38,San Francisco,Fit,Tuning,38
+2023-08-10,35,San Francisco,Fit,Tuning,39
+2023-08-11,43,San Francisco,Fit,Tuning,40
+2023-08-12,46,San Francisco,Fit,Tuning,41
+2023-08-13,50,San Francisco,Fit,Tuning,42
+2023-08-14,47,San Francisco,Fit,Tuning,43
+2023-08-15,47,San Francisco,Fit,Tuning,44
+2023-08-16,47,San Francisco,Fit,Tuning,45
+2023-08-17,46,San Francisco,Fit,Tuning,46
+2023-08-18,48,San Francisco,Fit,Tuning,47
+2023-08-19,39,San Francisco,Fit,Tuning,48
+2023-08-20,37,San Francisco,Fit,Tuning,49
+2023-08-21,43,San Francisco,Fit,Tuning,50
+2023-08-22,46,San Francisco,Fit,Tuning,51
+2023-08-23,51,San Francisco,Fit,Tuning,52
+2023-08-24,46,San Francisco,Fit,Tuning,53
+2023-08-25,44,San Francisco,Fit,Tuning,54
+2023-08-26,52,San Francisco,Fit,Tuning,55
+2023-08-27,43,San Francisco,Fit,Tuning,56
+2023-08-28,45,San Francisco,Fit,Tuning,57
+2023-08-29,53,San Francisco,Fit,Tuning,58
+2023-08-30,50,San Francisco,Fit,Tuning,59
+2023-08-31,51,San Francisco,Fit,Tuning,60
+2023-09-01,51,San Francisco,Fit,Tuning,61
+2023-09-02,38,San Francisco,Fit,Tuning,62
+2023-09-03,34,San Francisco,Fit,Tuning,63
+2023-09-04,36,San Francisco,Fit,Tuning,64
+2023-09-05,37,San Francisco,Fit,Tuning,65
+2023-09-06,45,San Francisco,Fit,Tuning,66
+2023-09-07,51,San Francisco,Fit,Tuning,67
+2023-09-08,51,San Francisco,Fit,Tuning,68
+2023-09-09,56,San Francisco,Fit,Tuning,69
+2023-09-10,64,San Francisco,Fit,Tuning,70
+2023-09-11,63,San Francisco,Fit,Tuning,71
+2023-09-12,66,San Francisco,Fit,Tuning,72
+2023-09-13,57,San Francisco,Fit,Tuning,73
+2023-09-14,59,San Francisco,Fit,Tuning,74
+2023-09-15,46,San Francisco,Fit,Tuning,75
+2023-09-16,49,San Francisco,Fit,Tuning,76
+2023-09-17,50,San Francisco,Fit,Tuning,77
+2023-09-18,50,San Francisco,Fit,Tuning,78
+2023-09-19,46,San Francisco,Fit,Tuning,79
+2023-09-20,47,San Francisco,Fit,Tuning,80
+2023-09-21,43,San Francisco,Fit,Tuning,81
+2023-09-22,47,San Francisco,Fit,Tuning,82
+2023-09-23,45,San Francisco,Fit,Tuning,83
+2023-09-24,54,San Francisco,Fit,Tuning,84
+2023-09-25,54,San Francisco,Fit,Tuning,85
+2023-09-26,44,San Francisco,Fit,Tuning,86
+2023-09-27,49,San Francisco,Fit,Tuning,87
+2023-09-28,50,San Francisco,Fit,Tuning,88
+2023-09-29,46,San Francisco,Fit,Tuning,89
+2023-09-30,47,San Francisco,Fit,Tuning,90
+2023-10-01,42,San Francisco,Fit,Tuning,91
+2023-10-02,46,San Francisco,Training,Tuning,92
+2023-10-03,52,San Francisco,Training,Tuning,93
+2023-10-04,52,San Francisco,Training,Tuning,94
+2023-10-05,55,San Francisco,Training,Tuning,95
+2023-10-06,53,San Francisco,Training,Tuning,96
+2023-10-07,56,San Francisco,Training,Tuning,97
+2023-10-08,49,San Francisco,Training,Tuning,98
+2023-10-09,55,San Francisco,Training,Tuning,99
+2023-10-10,48,San Francisco,Training,Tuning,100
+2023-10-11,54,San Francisco,Training,Tuning,101
+2023-10-12,54,San Francisco,Training,Tuning,102
+2023-10-13,54,San Francisco,Training,Tuning,103
+2023-10-14,49,San Francisco,Training,Tuning,104
+2023-10-15,48,San Francisco,Training,Tuning,105
+2023-10-16,44,San Francisco,Training,Tuning,106
+2023-10-17,43,San Francisco,Training,Tuning,107
+2023-10-18,42,San Francisco,Training,Tuning,108
+2023-10-19,41,San Francisco,Training,Tuning,109
+2023-10-20,42,San Francisco,Training,Tuning,110
+2023-10-21,48,San Francisco,Training,Tuning,111
+2023-10-22,48,San Francisco,Training,Tuning,112
+2023-10-23,42,San Francisco,Training,Tuning,113
+2023-10-24,45,San Francisco,Training,Tuning,114
+2023-10-25,42,San Francisco,Training,Tuning,115
+2023-10-26,41,San Francisco,Training,Tuning,116
+2023-10-27,39,San Francisco,Training,Tuning,117
+2023-10-28,41,San Francisco,Training,Tuning,118
+2023-10-29,47,San Francisco,Training,Tuning,119
+2023-10-30,47,San Francisco,Eval,Fit,120
+2023-10-31,47,San Francisco,Eval,Fit,121
+2023-11-01,47,San Francisco,Eval,Fit,122
+2023-11-02,49,San Francisco,Eval,Fit,123
+2023-11-03,46,San Francisco,Eval,Fit,124
+2023-11-04,49,San Francisco,Eval,Fit,125
+2023-11-05,50,San Francisco,Eval,Fit,126
+2023-11-06,47,San Francisco,Eval,Fit,127
+2023-11-07,55,San Francisco,Eval,Fit,128
+2023-11-08,56,San Francisco,Eval,Fit,129
+2023-11-09,50,San Francisco,Eval,Fit,130
+2023-11-10,56,San Francisco,Eval,Fit,131
+2023-11-11,60,San Francisco,Eval,Fit,132
+2023-11-12,60,San Francisco,Eval,Fit,133
+2023-11-13,55,San Francisco,Eval,Fit,134
+2023-11-14,50,San Francisco,Eval,Fit,135
+2023-11-15,51,San Francisco,Eval,Fit,136
+2023-11-16,48,San Francisco,Eval,Fit,137
+2023-11-17,47,San Francisco,Eval,Fit,138
+2023-11-18,46,San Francisco,Eval,Fit,139
+2023-11-19,40,San Francisco,Eval,Fit,140
+2023-11-20,42,San Francisco,Eval,Fit,141
+2023-11-21,41,San Francisco,Eval,Fit,142
+2023-11-22,46,San Francisco,Eval,Fit,143
+2023-11-23,49,San Francisco,Eval,Fit,144
+2023-11-24,53,San Francisco,Eval,Fit,145
+2023-11-25,50,San Francisco,Eval,Fit,146
+2023-11-26,63,San Francisco,Eval,Fit,147
+2023-11-27,66,San Francisco,Eval,Fit,148
+2023-11-28,58,San Francisco,Eval,Fit,149
+2023-11-29,45,San Francisco,Eval,Fit,150
+2023-11-30,59,San Francisco,Eval,Fit,151
+2023-12-01,62,San Francisco,Eval,Fit,152
+2023-12-02,55,San Francisco,Eval,Fit,153
+2023-12-03,51,San Francisco,Eval,Fit,154
+2023-12-04,51,San Francisco,Eval,Fit,155
+2023-12-05,57,San Francisco,Eval,Fit,156
+2023-12-06,49,San Francisco,Eval,Fit,157
+2023-12-07,54,San Francisco,Eval,Fit,158
+2023-12-08,54,San Francisco,Eval,Fit,159
+2023-12-09,54,San Francisco,Eval,Fit,160
+2023-12-10,54,San Francisco,Eval,Fit,161
+2023-12-11,50,San Francisco,Eval,Fit,162
+2023-12-12,53,San Francisco,Eval,Fit,163
+2023-12-13,52,San Francisco,Eval,Fit,164
+2023-12-14,52,San Francisco,Eval,Fit,165
+2023-12-15,64,San Francisco,Eval,Fit,166
+2023-12-16,65,San Francisco,Eval,Fit,167
+2023-12-17,52,San Francisco,Eval,Fit,168
+2023-12-18,52,San Francisco,Eval,Fit,169
+2023-12-19,49,San Francisco,Eval,Fit,170
+2023-12-20,56,San Francisco,Eval,Fit,171
+2023-12-21,69,San Francisco,Eval,Fit,172
+2023-12-22,67,San Francisco,Eval,Fit,173
+2023-12-23,59,San Francisco,Eval,Fit,174
+2023-12-24,64,San Francisco,Eval,Fit,175
+2023-12-25,64,San Francisco,Eval,Fit,176
+2023-12-26,68,San Francisco,Eval,Fit,177
+2023-12-27,69,San Francisco,Eval,Fit,178
+2023-12-28,70,San Francisco,Eval,Fit,179
+2023-12-29,62,San Francisco,Eval,Fit,180
+2023-12-30,64,San Francisco,Eval,Fit,181
+2023-12-31,61,San Francisco,Eval,Fit,182
+2024-01-01,65,San Francisco,Eval,Fit,183
+2024-01-02,69,San Francisco,Eval,Fit,184
+2024-01-03,80,San Francisco,Eval,Fit,185
+2024-01-04,76,San Francisco,Eval,Fit,186
+2024-01-05,87,San Francisco,Eval,Fit,187
+2024-01-06,81,San Francisco,Eval,Fit,188
+2024-01-07,86,San Francisco,Eval,Fit,189
+2024-01-08,76,San Francisco,Eval,Fit,190
+2024-01-09,69,San Francisco,Eval,Fit,191
+2024-01-10,78,San Francisco,Eval,Fit,192
+2024-01-11,76,San Francisco,Eval,Fit,193
+2024-01-12,74,San Francisco,Eval,Fit,194
+2024-01-13,79,San Francisco,Eval,Fit,195
+2024-01-14,83,San Francisco,Eval,Fit,196
+2024-01-15,82,San Francisco,Eval,Fit,197
+2024-01-16,80,San Francisco,Eval,Fit,198
+2024-01-17,78,San Francisco,Eval,Fit,199
+2024-01-18,82,San Francisco,Eval,Fit,200
+2024-01-19,79,San Francisco,Eval,Fit,201
+2024-01-20,60,San Francisco,Eval,Fit,202
+2024-01-21,58,San Francisco,Eval,Fit,203
+2024-01-22,45,San Francisco,Eval,Fit,204
+2024-01-23,59,San Francisco,Eval,Fit,205
+2024-01-24,66,San Francisco,Eval,Fit,206
+2024-01-25,63,San Francisco,Eval,Fit,207
+2024-01-26,58,San Francisco,Eval,Fit,208
+2024-01-27,52,San Francisco,Eval,Fit,209
+2024-01-28,53,San Francisco,Eval,Fit,210
+2024-01-29,55,San Francisco,Eval,Fit,211
+2024-01-30,49,San Francisco,Eval,Fit,212
+2024-01-31,44,San Francisco,Eval,Fit,213
+2024-02-01,44,San Francisco,Eval,Fit,214
+2024-02-02,48,San Francisco,Eval,Fit,215
+2024-02-03,47,San Francisco,Eval,Fit,216
+2024-02-04,42,San Francisco,Eval,Fit,217
+2024-02-05,38,San Francisco,Eval,Fit,218
+2024-02-06,38,San Francisco,Eval,Fit,219
+2024-02-07,38,San Francisco,Eval,Fit,220
+2024-02-08,35,San Francisco,Eval,Fit,221
+2024-02-09,38,San Francisco,Eval,Fit,222
+2024-02-10,43,San Francisco,Eval,Fit,223
+2024-02-11,47,San Francisco,Eval,Fit,224
+2024-02-12,30,San Francisco,Eval,Fit,225
+2024-02-13,32,San Francisco,Eval,Fit,226
+2024-02-14,56,San Francisco,Eval,Fit,227
+2024-02-15,44,San Francisco,Eval,Fit,228
+2024-02-16,49,San Francisco,Eval,Fit,229
+2024-02-17,46,San Francisco,Eval,Fit,230
+2024-02-18,46,San Francisco,Eval,Fit,231
+2024-02-19,40,San Francisco,Eval,Fit,232
+2024-02-20,41,San Francisco,Eval,Fit,233
+2024-02-21,40,San Francisco,Eval,Fit,234
+2024-02-22,35,San Francisco,Eval,Fit,235
+2024-02-23,27,San Francisco,Eval,Fit,236
+2024-02-24,27,San Francisco,Eval,Fit,237
+2024-02-25,32,San Francisco,Eval,Fit,238
+2024-02-26,30,San Francisco,Eval,Fit,239
+2024-02-27,26,San Francisco,Eval,Fit,240
+2024-02-28,29,San Francisco,Eval,Fit,241
+2024-02-29,30,San Francisco,Eval,Fit,242
+2024-03-01,32,San Francisco,Eval,Fit,243
+2024-03-02,32,San Francisco,Eval,Fit,244
+2024-03-03,37,San Francisco,Eval,Fit,245
+2024-03-04,43,San Francisco,Eval,Fit,246
+2024-03-05,41,San Francisco,Eval,Fit,247
+2024-03-06,40,San Francisco,Eval,Fit,248
+2024-03-07,40,San Francisco,Eval,Fit,249
+2024-03-08,39,San Francisco,Eval,Fit,250
+2024-03-09,34,San Francisco,Eval,Fit,251
+2024-03-10,38,San Francisco,Eval,Fit,252
+2024-03-11,40,San Francisco,Eval,Fit,253
+2024-03-12,35,San Francisco,Eval,Fit,254
+2024-03-13,31,San Francisco,Eval,Fit,255
+2024-03-14,34,San Francisco,Eval,Fit,256
+2024-03-15,33,San Francisco,Eval,Fit,257
+2024-03-16,28,San Francisco,Eval,Fit,258
+2024-03-17,29,San Francisco,Eval,Fit,259
+2024-03-18,25,San Francisco,Eval,Fit,260
+2024-03-19,29,San Francisco,Eval,Fit,261
+2024-03-20,32,San Francisco,Eval,Fit,262
+2024-03-21,28,San Francisco,Eval,Fit,263
+2024-03-22,26,San Francisco,Eval,Fit,264
+2024-03-23,25,San Francisco,Eval,Fit,265
+2024-03-24,28,San Francisco,Eval,Fit,266
+2024-03-25,25,San Francisco,Eval,Fit,267
+2024-03-26,24,San Francisco,Eval,Fit,268
+2024-03-27,24,San Francisco,Eval,Fit,269
+2024-03-28,26,San Francisco,Eval,Fit,270
+2024-03-29,33,San Francisco,Eval,Fit,271
+2024-03-30,32,San Francisco,Eval,Fit,272
+2024-03-31,30,San Francisco,Eval,Fit,273
+2024-04-01,30,San Francisco,Eval,Fit,274
+2024-04-02,27,San Francisco,Eval,Fit,275
+2024-04-03,23,San Francisco,Eval,Fit,276
+2024-04-04,22,San Francisco,Eval,Fit,277
+2024-04-05,31,San Francisco,Eval,Fit,278
+2024-04-06,27,San Francisco,Eval,Fit,279
+2024-04-07,30,San Francisco,Eval,Fit,280
+2024-04-08,28,San Francisco,Eval,Fit,281
+2024-04-09,27,San Francisco,Eval,Fit,282
+2024-04-10,23,San Francisco,Eval,Fit,283
+2024-04-11,20,San Francisco,Eval,Fit,284
+2024-04-12,24,San Francisco,Eval,Fit,285
+2024-04-13,21,San Francisco,Eval,Fit,286
+2024-04-14,19,San Francisco,Eval,Fit,287
+2024-04-15,22,San Francisco,Eval,Fit,288
+2024-04-16,21,San Francisco,Eval,Fit,289
+2024-04-17,24,San Francisco,Eval,Fit,290
+2024-04-18,24,San Francisco,Eval,Fit,291
+2024-04-19,17,San Francisco,Eval,Fit,292
+2024-04-20,17,San Francisco,Eval,Fit,293
+2024-04-21,22,San Francisco,Eval,Fit,294
+2024-04-22,22,San Francisco,Eval,Fit,295
+2024-04-23,20,San Francisco,Eval,Fit,296
+2024-04-24,24,San Francisco,Eval,Fit,297
+2024-04-25,26,San Francisco,Eval,Fit,298
+2024-04-26,35,San Francisco,Eval,Fit,299
+2024-04-27,32,San Francisco,Eval,Fit,300
+2024-04-28,34,San Francisco,Eval,Fit,301
+2024-04-29,33,San Francisco,Eval,Fit,302
+2024-04-30,23,San Francisco,Eval,Fit,303
+2024-05-01,13,San Francisco,Eval,Fit,304
+2024-05-02,16,San Francisco,Eval,Fit,305
+2024-05-03,15,San Francisco,Eval,Fit,306
+2024-05-04,16,San Francisco,Eval,Fit,307
+2024-05-05,16,San Francisco,Eval,Fit,308
+2024-05-06,14,San Francisco,Eval,Fit,309
+2024-05-07,11,San Francisco,Eval,Fit,310
+2024-05-08,13,San Francisco,Eval,Fit,311
+2024-05-09,11,San Francisco,Eval,Fit,312
+2024-05-10,9,San Francisco,Eval,Fit,313
+2024-05-11,12,San Francisco,Eval,Fit,314
+2024-05-12,12,San Francisco,Eval,Eval,315
+2024-05-13,11,San Francisco,Eval,Eval,316
+2024-05-14,20,San Francisco,Eval,Eval,317
+2024-05-15,12,San Francisco,Eval,Eval,318
+2024-05-16,18,San Francisco,Eval,Eval,319
+2024-05-17,17,San Francisco,Eval,Eval,320
+2024-05-18,14,San Francisco,Eval,Eval,321
+2024-05-19,15,San Francisco,Eval,Eval,322
+2024-05-20,14,San Francisco,Eval,Eval,323
+2024-05-21,4,San Francisco,Eval,Eval,324
+2024-05-22,10,San Francisco,Eval,Eval,325
+2024-05-23,13,San Francisco,Eval,Eval,326
+2024-05-24,13,San Francisco,Eval,Eval,327
+2024-05-25,11,San Francisco,Eval,Eval,328
+2024-05-26,13,San Francisco,Eval,Eval,329
+2024-05-27,14,San Francisco,Eval,Eval,330
+2024-05-28,14,San Francisco,Eval,Eval,331
+2024-05-29,19,San Francisco,Eval,Eval,332
+2024-05-30,18,San Francisco,Eval,Eval,333
+2024-05-31,21,San Francisco,Eval,Eval,334
+2024-06-01,20,San Francisco,Eval,Eval,335
+2024-06-02,20,San Francisco,Eval,Eval,336
+2024-06-03,24,San Francisco,Eval,Eval,337
+2024-06-04,25,San Francisco,Eval,Eval,338
+2024-06-05,23,San Francisco,Eval,Eval,339
+2024-06-06,26,San Francisco,Eval,Eval,340
+2024-06-07,24,San Francisco,Eval,Eval,341
+2024-06-08,21,San Francisco,Eval,Eval,342
+2024-06-09,19,San Francisco,Eval,Eval,343
+2024-06-10,17,San Francisco,Eval,Eval,344
+2024-06-11,17,San Francisco,Eval,Eval,345
+2024-06-12,17,San Francisco,Eval,Eval,346
+2024-06-13,16,San Francisco,Eval,Eval,347
+2024-06-14,17,San Francisco,Eval,Eval,348
+2024-06-15,16,San Francisco,Eval,Eval,349
+2024-06-16,18,San Francisco,Eval,Eval,350
+2024-06-17,22,San Francisco,Eval,Eval,351
+2024-06-18,28,San Francisco,Eval,Eval,352
+2024-06-19,22,San Francisco,Eval,Eval,353
+2024-06-20,19,San Francisco,Eval,Eval,354
+2024-06-21,23,San Francisco,Eval,Eval,355
+2024-06-22,19,San Francisco,Eval,Eval,356
+2024-06-23,18,San Francisco,Eval,Eval,357
+2024-06-24,22,San Francisco,Eval,Eval,358
+2024-06-25,23,San Francisco,Eval,Eval,359
+2024-06-26,19,San Francisco,Eval,Eval,360
+2024-06-27,18,San Francisco,Eval,Eval,361
+2024-06-28,22,San Francisco,Eval,Eval,362
+2024-06-29,24,San Francisco,Eval,Eval,363
+2024-06-30,25,San Francisco,Eval,Eval,364
+2024-07-01,23,San Francisco,Eval,Eval,365
+2024-07-02,33,San Francisco,Eval,Eval,366
+2024-07-03,32,San Francisco,Eval,Eval,367
+2024-07-04,22,San Francisco,Eval,Eval,368
+2024-07-05,25,San Francisco,Eval,Eval,369
+2024-07-06,24,San Francisco,Eval,Eval,370
+2024-07-07,27,San Francisco,Eval,Eval,371
+2024-07-08,26,San Francisco,Eval,Eval,372
+2024-07-09,18,San Francisco,Eval,Eval,373
+2024-07-10,22,San Francisco,Eval,Eval,374
+2024-07-11,25,San Francisco,Eval,Eval,375
+2024-07-12,19,San Francisco,Eval,Eval,376
+2024-07-13,26,San Francisco,Eval,Eval,377
+2024-07-14,29,San Francisco,Eval,Eval,378
+2024-07-15,30,San Francisco,Eval,Eval,379
+2024-07-16,27,San Francisco,Eval,Eval,380
+2024-07-17,29,San Francisco,Eval,Eval,381
+2024-07-18,34,San Francisco,Eval,Eval,382
+2024-07-19,45,San Francisco,Eval,Eval,383
+2024-07-20,34,San Francisco,Eval,Eval,384
+2024-07-21,27,San Francisco,Eval,Eval,385
+2024-07-22,36,San Francisco,Eval,Eval,386
+2024-07-23,33,San Francisco,Eval,Eval,387
+2024-07-24,34,San Francisco,Eval,Eval,388
+2024-07-25,31,San Francisco,Eval,Eval,389
+2024-07-26,29,San Francisco,Eval,Eval,390
+2024-07-27,27,San Francisco,Eval,Eval,391
+2024-07-28,23,San Francisco,Eval,Eval,392
+2024-07-29,25,San Francisco,Eval,Eval,393
+2024-07-30,24,San Francisco,Eval,Eval,394
+2024-07-31,21,San Francisco,Eval,Eval,395
